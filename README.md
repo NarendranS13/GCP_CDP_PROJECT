@@ -1,0 +1,1 @@
+Sample file to prepare fake Sales data
